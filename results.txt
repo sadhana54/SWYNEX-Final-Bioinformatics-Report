@@ -1,0 +1,27 @@
+# Results of TP53 Sequence Analysis
+
+Reference accession: NM_000546.6
+
+Organism: Homo sapiens
+
+Sequence length: [Enter result]
+
+A nucleotide count: [Enter result]
+
+T nucleotide count: [Enter result]
+
+G nucleotide count: [Enter result]
+
+C nucleotide count: [Enter result]
+
+GC content: [Enter result] %
+
+## Interpretation
+
+The sequence length represents the total number of bases in the reference transcript.
+
+The nucleotide counts describe the composition of the sequence.
+
+The GC content indicates the proportion of guanine and cytosine bases.
+
+These results describe the selected reference sequence and do not prove a disease condition or genetic mutation.
